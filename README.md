@@ -75,11 +75,3 @@ A recorded set of changes with a descriptive message.
 
 How can S3 host this website?
 Upload these files to an S3 bucket and configure static website hosting. Actual AWS hosting is a separate step.
-
-Did you use AI?
-I used AI to help build the site from my details and photo, and I am learning the code so I can explain and modify it.
-
-## Upload to GitHub
-Use your account itsAG7 and your personal-portfolio-website repository. Upload the contents of this extracted folder using Add file and Upload files. Keep index.html at the root and the photo inside assets. Replace the matching older files if already uploaded, then commit with a clear message.
-
-Official guide https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository
