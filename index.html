@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aaradhya Goyal | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Introduction and photo -->
+    <header id="home">
+        <img src="assets/aaradhya-goyal.jpg" alt="Portrait of Aaradhya Goyal">
+        <h1>Aaradhya Goyal</h1>
+        <p>Content Creator | IT Student | Cricket Lover</p>
+    </header>
+    <!-- Links use section ids to move around the page. -->
+    <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I am Aaradhya Goyal, an Information Technology student and content creator with a passion for cricket. I began creating content in April and enjoy researching topics, learning new things, and sharing ideas through videos and writing.</p>
+            <p>I am also interested in prompt engineering and exploring how AI can support creativity and learning.</p>
+        </section>
+        <section id="education">
+            <h2>Education</h2>
+            <h3>B.Tech in Information Technology</h3>
+            <p>KIET Deemed to be University</p>
+            <h3>School Education</h3>
+            <p>Ch. Chhabil Dass Public School</p>
+        </section>
+        <section id="skills">
+            <h2>My Skills</h2>
+            <ul>
+                <li>Photo editing</li>
+                <li>Video editing</li>
+                <li>Public speaking</li>
+                <li>Writing</li>
+            </ul>
+        </section>
+        <section id="projects">
+            <h2>My Projects</h2>
+            <h3>India: 12 Years Later</h3>
+            <p>A content series that brings together my interest in research, writing, and storytelling.</p>
+            <h3>Uttar Ki Udaan</h3>
+            <p>A content series exploring the development, policies, and opportunities of Uttar Pradesh.</p>
+            <p>Explore my content on <a href="https://www.instagram.com/aaradhyagoyal.7">Instagram</a> and <a href="https://www.youtube.com/@aaradhyagoyal7">YouTube</a>.</p>
+        </section>
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>Email <a href="mailto:aaradhyagoyalg8508@gmail.com">aaradhyagoyalg8508@gmail.com</a></p>
+            <p><a href="https://github.com/itsAG7">My GitHub profile</a></p>
+            <h3>Contact Form Demo</h3>
+            <p>Enter your details to check the form. To send a message, use my email link above.</p>
+            <!-- The function runs when this form is submitted. -->
+            <form onsubmit="return checkForm()">
+                <label for="name">Your name</label>
+                <input type="text" id="name" autocomplete="name" required>
+                <label for="email">Your email</label>
+                <input type="email" id="email" autocomplete="email" required>
+                <label for="message">Your message</label>
+                <textarea id="message" rows="4" required></textarea>
+                <button type="submit">Check Form</button>
+                <p id="result" role="status"></p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Aaradhya Goyal</p>
+        <a href="#home">Back to top</a>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
